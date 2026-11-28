@@ -1,7 +1,8 @@
 # niri-only packages. Installed when compositor = niri or both.
-# swaylock and swayidle are optional at runtime: the shell's own
-# ext-session-lock plugin is the secure default. They are not baked into
-# the offline ISO until they are present in its package cache.
+# swayidle drives idle (lock, display off, suspend) and wlsunset Night Light;
+# locking itself is the shell's own ext-session-lock plugin, not swaylock.
 
 niri
 xwayland-satellite
+swayidle
+wlsunset
