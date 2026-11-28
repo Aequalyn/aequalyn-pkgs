@@ -3,6 +3,8 @@
 
 # Compositor + shell
 hyprland
+niri
+xwayland-satellite
 xorg-xwayland
 quickshell
 matugen

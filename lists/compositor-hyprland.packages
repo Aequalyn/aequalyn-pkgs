@@ -1,0 +1,8 @@
+# Hyprland-only packages. Installed when compositor = hyprland or both.
+
+hyprland
+xorg-xwayland
+hyprlock
+hypridle
+hyprshutdown
+xdg-desktop-portal-hyprland

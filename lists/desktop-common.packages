@@ -1,0 +1,104 @@
+# Shared desktop packages: QuickShell runtime, themes, fonts, tools and apps.
+# Both compositor variants need these.
+
+
+# Compositor + shell
+quickshell
+matugen
+awww
+# polkit-gnome's GTK agent works on virtio-gpu VMs where hyprpolkitagent
+# crashes while rendering its password dialog (breaking pkexec).
+polkit-gnome
+# graceful shutdown menu used by the SUPER+SHIFT+M exit bind
+
+# Qt / GTK runtime
+qt6-base
+qt6-declarative
+qt6-svg
+qt6-wayland
+qt6-multimedia
+qt6-5compat
+qt6-virtualkeyboard
+qt6ct
+adwaita-icon-theme
+gnome-themes-extra
+adw-gtk-theme
+papirus-icon-theme
+xdg-desktop-portal-gtk
+xdg-user-dirs
+libnotify
+gnome-keyring
+libsecret
+
+# Fonts
+ttf-jetbrains-mono-nerd
+noto-fonts
+noto-fonts-emoji
+noto-fonts-cjk
+
+# Bluetooth (Quickshell's native Quickshell.Bluetooth talks to org.bluez)
+bluez
+bluez-utils
+# pactl / card profiles for the Bluetooth audio-profile selector
+libpulse
+pipewire-pulse
+
+# Shell runtime dependencies
+xdg-utils
+xdg-terminal-exec
+gtk3
+brightnessctl
+playerctl
+pamixer
+jq
+fzf
+wl-clipboard
+cliphist
+grim
+slurp
+swappy
+gpu-screen-recorder
+imagemagick
+# `sensors` fallback for the temperature bar plugin. mesa already pulls this
+# in, but keep it explicit so the plugin cannot silently fall back to "N/A".
+lm_sensors
+# WebP/TIFF/HEIF image plugins: wallpaper-picker thumbnails and clipboard
+# history previews. PNG/JPEG/GIF/SVG are already covered by qt6-base/qt6-svg.
+qt6-imageformats
+gum
+dialog
+zenity
+python
+gptfdisk
+parted
+# GUI disk utility (format/mount/benchmark drives), complements parted/gptfdisk
+gnome-disk-utility
+# Open source terminal coding agent
+opencode
+
+# Defaults (browser, file manager, tools)
+chromium
+vivaldi
+nautilus-python
+# Aequalyn FM's file daemon (plugins/aequalynfm/daemon/fmd.py) imports gi
+python-gobject
+# aequalyn-apply-fonts: reads font widths
+python-fonttools
+gvfs
+tumbler
+ffmpegthumbnailer
+# Atelier: video frames for live wallpapers + painted wallpapers
+ffmpeg
+sddm
+kitty
+foot
+fuzzel
+btop
+fastfetch
+mpv
+# DDWriter (local.packages): its Tk window, and powering off the drive afterwards
+tk
+udisks2
+imv
+evince
+intel-media-driver
