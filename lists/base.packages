@@ -4,6 +4,7 @@
 # Core
 base
 base-devel
+dkms
 linux
 linux-firmware
 linux-headers

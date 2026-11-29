@@ -23,7 +23,7 @@ pkgbuilds/    aequalyn-git, aequalyn-shell-git, aequalyn-themes-git, ddwriter, n
 
 - `lists/base.packages` — base system: base/base-devel, linux, firmware, mkinitcpio, sudo, git, polkit; btrfs/cryptsetup/dosfstools/efibootmgr/limine/plymouth/snapper/snap-pac/zram; microcode/sof; NM/iwd/wpa_supplicant/bluez; PipeWire; power profiles.
 - `lists/desktop.packages` — Hyprland/QuickShell desktop: compositor + shell (hyprland, quickshell, matugen, awww, polkit-gnome, hyprlock/idle/shutdown); Qt6/GTK runtime; fonts; Bluetooth; screenshot/clipboard tools; browsers (chromium, vivaldi); kitty/foot/fuzzel; btop/fastfetch/mpv; opencode; nautilus + python-gobject; udisks2/gvfs/tumbler.
-- `lists/hardware.packages` — conditional by CPU/GPU/wifi/laptop (amd/intel ucode; nvidia-open-dkms; mesa/vulkan; broadcom-wl-dkms; tlp).
+- `lists/hardware.packages` — conditional by CPU/GPU/wifi/laptop (amd/intel ucode; nvidia-open-dkms or nvidia-580xx-dkms by detected arch; mesa/vulkan; broadcom-wl-dkms; tlp).
 - `lists/offline-extra.packages` — extra packages baked into ISO offline repo: firefox, flatpak, tlp, broadcom-wl-dkms, NVIDIA/Mesa driver sets, linux-lts + headers. (`*-dkms` filtered out of live ISO.)
 - `lists/aur.packages` — online-only AUR packages, best effort: limine-mkinitcpio-hook, limine-snapper-sync, yay-bin, bibata-cursor-theme, adwaita-qt6, zen/brave/edge browsers, localsend, postman, VS Code. (mpvpaper prebuilt via local.packages.)
 - `lists/local.packages` — prebuilt local packages installed on live ISO and every install: mpvpaper, ddwriter, nudu.
@@ -55,6 +55,9 @@ pkgbuilds/    aequalyn-git, aequalyn-shell-git, aequalyn-themes-git, ddwriter, n
 Six prebuilt packages, no signatures (makepkg 7.1.0, "Unknown Packager"):
 
 - ddwriter 1.0.0-1 (any, MIT)
+- nvidia-580xx-dkms 580.196.07-1 (x86_64, custom)
+- nvidia-580xx-utils 580.196.07-1 (x86_64, custom)
+- lib32-nvidia-580xx-utils 580.196.07-1 (x86_64, custom)
 - limine-mkinitcpio-hook 1.40.0-1 (x86_64, GPL3)
 - limine-snapper-sync 1.32.1-1 (x86_64, GPL3)
 - mpvpaper 1.9-1 (x86_64, GPL3)

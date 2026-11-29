@@ -22,3 +22,15 @@ vulkan-intel
 # Common fallback kernel
 linux-lts
 linux-lts-headers
+
+# NVIDIA 580xx (legacy) userspace dependencies, so the cached AUR packages
+# in aur-cache/ can be installed offline when an older card is detected.
+libglvnd
+egl-wayland
+egl-wayland2
+egl-gbm
+egl-x11
+zlib
+lib32-libglvnd
+lib32-zlib
+nvidia-prime
