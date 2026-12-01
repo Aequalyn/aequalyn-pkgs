@@ -115,3 +115,7 @@ intel-media-driver
 # GUI partition editor + X server access for root GUI tools
 gparted
 xorg-xhost
+
+# The gaming session (Aequalyn Gaming): games in gamescope, the controller in the console
+gamescope
+python-evdev
