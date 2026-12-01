@@ -10,3 +10,4 @@ xdg-desktop-portal-hyprland
 # The gaming session (Aequalyn Gaming): games in gamescope, the controller in the console
 gamescope
 python-evdev
+wtype
