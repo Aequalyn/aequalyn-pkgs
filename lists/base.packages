@@ -51,3 +51,7 @@ rtkit
 # Power
 power-profiles-daemon
 upower
+
+# GUI partition editor + X server access for root GUI tools
+gparted
+xorg-xhost

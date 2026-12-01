@@ -111,3 +111,7 @@ udisks2
 imv
 evince
 intel-media-driver
+
+# GUI partition editor + X server access for root GUI tools
+gparted
+xorg-xhost
