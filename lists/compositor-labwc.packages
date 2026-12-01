@@ -1,0 +1,16 @@
+# labwc-only packages. The labwc session entry is always installed; this set
+# makes "Aequalyn (labwc)" work without reinstalling.
+
+labwc
+# libinput: input device handling for labwc, and what the Aequalyn gesture
+# helper (aequalyn-gestures) reads touchpad events through. Reading /dev/input
+# needs membership in the `input` group, which the installer adds.
+libinput
+libinput-tools
+# swayidle drives idle (lock, display off, suspend); locking itself is the
+# shell's own ext-session-lock plugin, not swaylock.
+swayidle
+# wlsunset Night Light
+wlsunset
+# wtype: synthesised keystrokes for clipscape paste + held-modifier shortcuts
+wtype

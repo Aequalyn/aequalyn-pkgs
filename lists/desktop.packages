@@ -4,6 +4,8 @@
 # Compositor + shell
 hyprland
 niri
+labwc
+libinput
 xwayland-satellite
 xorg-xwayland
 quickshell
