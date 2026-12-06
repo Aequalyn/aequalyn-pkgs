@@ -14,3 +14,5 @@ swayidle
 wlsunset
 # wtype: synthesised keystrokes for clipscape paste + held-modifier shortcuts
 wtype
+# wlr-randr: Screens (Super + O) reads and sets the outputs through it
+wlr-randr

@@ -6,6 +6,11 @@ hyprland
 niri
 labwc
 libinput
+# niri and labwc: idle (lock, screen off, suspend), Night Light, touchpad gestures
+swayidle
+wlsunset
+libinput-tools
+wlr-randr
 xwayland-satellite
 xorg-xwayland
 quickshell
