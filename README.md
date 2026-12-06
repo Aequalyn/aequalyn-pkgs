@@ -5,7 +5,11 @@ Package lists, install profiles and PKGBUILDs for Aequalyn.
 ```
 lists/
 ├── base.packages            the system
-├── desktop.packages         Hyprland, Quickshell, matugen, awww, apps
+├── desktop-common.packages  Quickshell, matugen, awww, fonts, tools and apps every session needs
+├── compositor-hyprland.packages
+├── compositor-niri.packages
+├── compositor-labwc.packages  each session's compositor and its own helpers; all three are installed
+├── desktop.packages         the same in one list, for bundles made before the split
 ├── hardware.packages        firmware and drivers
 ├── offline-extra.packages   extra packages bundled in the ISO's offline repo
 ├── aur.packages             built after install, online, best effort
