@@ -4,6 +4,9 @@
 
 # Compositor + shell
 quickshell
+# the wall around a Store plugin's own process, and its notifications-only bus
+bubblewrap
+xdg-dbus-proxy
 matugen
 awww
 # polkit-gnome's GTK agent works on virtio-gpu VMs where hyprpolkitagent
