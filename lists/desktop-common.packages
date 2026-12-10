@@ -7,6 +7,8 @@ quickshell
 # the wall around a Store plugin's own process, and its notifications-only bus
 bubblewrap
 xdg-dbus-proxy
+# the firewall (aequalyn-firewall: Aequalyn's own table, loaded by nftables.service)
+nftables
 matugen
 awww
 # polkit-gnome's GTK agent works on virtio-gpu VMs where hyprpolkitagent
