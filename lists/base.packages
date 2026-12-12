@@ -19,6 +19,8 @@ cryptsetup
 dosfstools
 efibootmgr
 limine
+# Windows NTFS partitions (dual boot): mount/read/write from the desktop
+ntfs-3g
 plymouth
 snapper
 snap-pac
