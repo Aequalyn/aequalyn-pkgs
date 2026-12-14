@@ -1,6 +1,7 @@
 # Developer: languages, tools and editors
 neovim
 helix
+zed
 git
 lazygit
 github-cli

@@ -32,7 +32,7 @@ pkgbuilds/    aequalyn-git, aequalyn-shell-git, aequalyn-themes-git, ddwriter, n
 
 - `minimal.packages` — chromium, nautilus, kitty, fuzzel, grim.
 - `student.packages` — libreoffice-fresh, obs-studio, xournalpp, calibre, thunderbird.
-- `dev.packages` — Development: neovim, git, lazygit, github-cli, nodejs, pnpm, npm, rust, go, python, python-pip, uv, docker, docker-compose, mise, ripgrep, fd, bat, eza, jq.
+- `dev.packages` — Development: neovim, helix, zed, git, lazygit, github-cli, nodejs, pnpm, npm, rust, go, python, python-pip, uv, docker, docker-compose, mise, ripgrep, fd, bat, eza, jq.
 - `creative.packages` — gimp, inkscape, blender, krita, kdenlive, obs-studio, audacity, darktable.
 - `gaming.packages` — steam, gamemode, mangohud, lutris, wine, winetricks, lib32-gamemode, lib32-mangohud, discord.
 - `ai.packages` — ollama, llama-cpp, python-pytorch.
