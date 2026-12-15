@@ -21,13 +21,13 @@ def names(f):
 
 combined = names(LISTS / "desktop.packages")
 split = []
-for f in ("desktop-common", "compositor-hyprland", "compositor-niri", "compositor-labwc"):
+for f in ("desktop-common", "compositor-hyprland", "compositor-niri", "compositor-labwc", "gaming-session"):
     split += names(LISTS / f"{f}.packages")
 ok(set(combined) == set(split),
    f"combined == split union (missing from combined: {sorted(set(split) - set(combined))}, "
    f"only in combined: {sorted(set(combined) - set(split))})")
 ok(len(combined) == len(set(combined)), "no package twice in the combined list")
-for f in ("base", "desktop-common", "desktop", "offline-extra", "aur", "local"):
+for f in ("base", "desktop-common", "desktop", "offline-extra", "aur", "local", "gaming-session", "compositor-hyprland", "compositor-niri", "compositor-labwc"):
     got = names(LISTS / f"{f}.packages")
     ok(len(got) == len(set(got)), f"no package twice in {f}.packages")
 

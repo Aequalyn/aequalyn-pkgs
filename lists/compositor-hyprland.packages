@@ -6,8 +6,5 @@ hyprlock
 hypridle
 hyprshutdown
 xdg-desktop-portal-hyprland
-
-# The gaming session (Aequalyn Gaming): games in gamescope, the controller in the console
-gamescope
-python-evdev
-wtype
+# The gaming session's packages (gamescope, python-evdev, wtype) live in
+# gaming-session.packages: the session is optional at install time.

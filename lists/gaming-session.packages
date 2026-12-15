@@ -1,0 +1,8 @@
+# The gaming session (Aequalyn Gaming): games in gamescope, the controller in the console.
+# Optional at install time (aequalyn.gaming_session in install.toml); the session
+# itself runs on Hyprland, so selecting it also brings the Hyprland set. Pulled
+# later with: aequalyn install compositor gaming
+
+gamescope
+python-evdev
+wtype
