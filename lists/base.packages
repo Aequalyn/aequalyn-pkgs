@@ -34,6 +34,7 @@ sof-firmware
 
 # Networking / Bluetooth
 networkmanager
+networkmanager-vpn-plugin-openvpn
 iwd
 wpa_supplicant
 wireless-regdb
