@@ -14,34 +14,33 @@ offline repository.
 ## Layout
 
 ```
-lists/        base, desktop, hardware, offline-extra, aur, local, profiles/*
+lists/        base, desktop-common, compositor-*, gaming-session, desktop (the old single list), hardware, offline-extra, aur, local, profiles/*
 aur-cache/    prebuilt packages baked into the offline repo
-pkgbuilds/    aequalyn-git, aequalyn-shell-git, aequalyn-themes-git, ddwriter, nudu
+pkgbuilds/    aequalyn-git, aequalyn-shell-git, aequalyn-themes-git, ddwriter, foot, nudu
 ```
 
 ## Package lists
 
-- `lists/base.packages` — base system: base/base-devel, linux, firmware, mkinitcpio, sudo, git, polkit; btrfs/cryptsetup/dosfstools/efibootmgr/limine/plymouth/snapper/snap-pac/zram; microcode/sof; NM/iwd/wpa_supplicant/bluez; PipeWire; power profiles.
+- `lists/base.packages` — base system: base/base-devel, linux, firmware, mkinitcpio, sudo, git, polkit; btrfs/cryptsetup/dosfstools/efibootmgr/limine/plymouth/snapper/snap-pac/zram; microcode/sof; NetworkManager with its OpenVPN plugin, iwd, wpa_supplicant, bluez; PipeWire; power profiles.
 - `lists/desktop.packages` — Hyprland/QuickShell desktop: compositor + shell (hyprland, quickshell, matugen, awww, polkit-gnome, hyprlock/idle/shutdown); Qt6/GTK runtime; fonts; Bluetooth; screenshot/clipboard tools; browsers (chromium, vivaldi); kitty/foot/fuzzel; btop/fastfetch/mpv; opencode; nautilus + python-gobject; udisks2/gvfs/tumbler. Kept equal to the union of `desktop-common` + `compositor-{hyprland,niri,labwc}` + `gaming-session` (tests/test_lists.py).
 - `lists/compositor-hyprland.packages` / `compositor-niri.packages` / `compositor-labwc.packages` — the per-runner sets the installer selects between (`compositor` in install.toml); `lists/gaming-session.packages` — the optional Aequalyn Gaming session's packages (gamescope, python-evdev, wtype), pulled later with `aequalyn install compositor gaming`.
 - `lists/hardware.packages` — conditional by CPU/GPU/wifi/laptop (amd/intel ucode; nvidia-open-dkms or nvidia-580xx-dkms by detected arch; mesa/vulkan; broadcom-wl-dkms; tlp).
 - `lists/offline-extra.packages` — extra packages baked into ISO offline repo: firefox, flatpak, tlp, broadcom-wl-dkms, NVIDIA/Mesa driver sets, linux-lts + headers. (`*-dkms` filtered out of live ISO.)
 - `lists/aur.packages` — online-only AUR packages, best effort: limine-mkinitcpio-hook, limine-snapper-sync, yay-bin, bibata-cursor-theme, adwaita-qt6, zen/brave/edge browsers, localsend, postman, VS Code. (mpvpaper prebuilt via local.packages.)
-- `lists/local.packages` — prebuilt local packages installed on live ISO and every install: mpvpaper, ddwriter, nudu.
+- `lists/local.packages` — prebuilt local packages installed on live ISO and every install: mpvpaper, ddwriter, nudu, and foot with live font changes.
 
 ## Profiles
 
+`minimal` is always in; the wizard offers the others, any of them together.
+
 - `minimal.packages` — chromium, nautilus, kitty, fuzzel, grim.
-- `student.packages` — libreoffice-fresh, obs-studio, xournalpp, calibre, thunderbird.
-- `dev.packages` — Development: neovim, helix, zed, git, lazygit, github-cli, nodejs, pnpm, npm, rust, go, python, python-pip, uv, docker, docker-compose, mise, ripgrep, fd, bat, eza, jq.
-- `creative.packages` — gimp, inkscape, blender, krita, kdenlive, obs-studio, audacity, darktable.
-- `gaming.packages` — steam, gamemode, mangohud, lutris, wine, winetricks, lib32-gamemode, lib32-mangohud, discord.
 - `ai.packages` — ollama, llama-cpp, python-pytorch.
-- `service.packages` — bitwarden, signal-desktop, tailscale, syncthing, openssh, rsync.
-- `editor.packages` — neovim, vim, helix, emacs, micro.
-- `style.packages` — nerd fonts: Fira Code, Cascadia Mono, Meslo LG Mono, Iosevka, Bitstream Vera Mono.
-- `browser.packages` — chromium, firefox, librewolf, qutebrowser.
-- `terminal.packages` — alacritty, foot, ghostty, kitty, wezterm.
+- `casual.packages` — discord, telegram-desktop, vlc, vlc-plugins-all, loupe, transmission-gtk, gnome-calculator, gnome-clocks, gnome-weather.
+- `creative.packages` — gimp, inkscape, blender, krita, kdenlive, obs-studio, audacity, darktable.
+- `dev.packages` — neovim, helix, zed, git, lazygit, github-cli, nodejs, pnpm, npm, rust, go, python, uv, docker, docker-compose, mise, ripgrep, fd, bat, eza, jq, ttf-firacode-nerd.
+- `gaming.packages` — steam, gamemode, mangohud, lutris, wine, winetricks, lib32-gamemode, lib32-mangohud, discord.
+- `student.packages` — libreoffice-fresh, calibre, xournalpp, obs-studio.
+- `work.packages` — libreoffice-fresh, thunderbird, bitwarden, signal-desktop, tailscale, syncthing, openssh, rsync.
 
 ## PKGBUILDs
 
@@ -53,17 +52,15 @@ pkgbuilds/    aequalyn-git, aequalyn-shell-git, aequalyn-themes-git, ddwriter, n
 
 ## aur-cache contents
 
-Six prebuilt packages, no signatures (makepkg 7.1.0, "Unknown Packager"):
+Prebuilt packages, no signatures:
 
-- ddwriter 1.0.0-1 (any, MIT)
-- nvidia-580xx-dkms 580.196.07-1 (x86_64, custom)
-- nvidia-580xx-utils 580.196.07-1 (x86_64, custom)
-- lib32-nvidia-580xx-utils 580.196.07-1 (x86_64, custom)
-- limine-mkinitcpio-hook 1.41.0-1 (x86_64, GPL3)
-- limine-snapper-sync 1.33.1-1 (x86_64, GPL3)
-- mpvpaper 1.9-1 (x86_64, GPL3)
-- nudu 0.2.0-1 (x86_64, MIT)
-- yay-bin 13.1.0-1 (x86_64, GPL-3.0-or-later)
+- ddwriter-1.0.0-1 (any)
+- foot-1.28.0-2.2 (x86_64)
+- limine-mkinitcpio-hook-1.41.0-1 (x86_64)
+- limine-snapper-sync-1.33.1-1 (x86_64)
+- mpvpaper-1.9-1 (x86_64)
+- nudu-0.2.0-2 (x86_64)
+- yay-bin-13.1.0-1 (x86_64)
 
 ## Update a prebuilt package
 
