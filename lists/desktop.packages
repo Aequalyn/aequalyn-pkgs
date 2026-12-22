@@ -130,3 +130,7 @@ xorg-xhost
 gamescope
 python-evdev
 wtype
+# python-libcamera: bindings the glance fork's capture backend needs on
+# MIPI/IPU cameras (raw Bayer nodes deliver no frames through V4L2)
+python-libcamera
+libcamera-ipa

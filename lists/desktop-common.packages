@@ -61,6 +61,10 @@ wl-clipboard
 cliphist
 # wtype: synthesised keystrokes (universal Super+C/V/X/A on niri/labwc, Clipscape paste)
 wtype
+# python-libcamera: bindings the glance fork's capture backend needs on
+# MIPI/IPU cameras (raw Bayer nodes deliver no frames through V4L2)
+python-libcamera
+libcamera-ipa
 grim
 slurp
 swappy
