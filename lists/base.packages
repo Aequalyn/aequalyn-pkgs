@@ -17,6 +17,8 @@ polkit
 btrfs-progs
 cryptsetup
 dosfstools
+# exFAT (USB/SD cards and shared Windows/data volumes): tools for the kernel exfat driver
+exfatprogs
 efibootmgr
 limine
 # Windows NTFS partitions (dual boot): mount/read/write from the desktop

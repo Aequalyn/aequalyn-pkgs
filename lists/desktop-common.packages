@@ -59,6 +59,8 @@ jq
 fzf
 wl-clipboard
 cliphist
+# wtype: synthesised keystrokes (universal Super+C/V/X/A on niri/labwc, Clipscape paste)
+wtype
 grim
 slurp
 swappy
