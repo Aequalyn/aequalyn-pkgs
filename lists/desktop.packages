@@ -61,6 +61,15 @@ bluez-utils
 # pactl / card profiles for the Bluetooth audio-profile selector
 libpulse
 pipewire-pulse
+# Printers (aequalyn-printing, off until the Printers page turns it on): cups-filters and
+# ghostscript turn what apps print into what a printer reads, avahi and nss-mdns find the ones
+# on the network, ipp-usb lets a USB one work without a driver
+cups
+cups-filters
+ghostscript
+avahi
+nss-mdns
+ipp-usb
 
 # Shell runtime dependencies
 xdg-utils
