@@ -35,7 +35,7 @@ pkgbuilds/    aequalyn-git, aequalyn-shell-git, aequalyn-themes-git, ddwriter, f
 
 - `minimal.packages` — chromium, nautilus, kitty, fuzzel, grim.
 - `ai.packages` — ollama, llama-cpp, python-pytorch.
-- `casual.packages` — discord, telegram-desktop, vlc, vlc-plugins-all, loupe, transmission-gtk, gnome-calculator, gnome-clocks, gnome-weather.
+- `casual.packages` — discord, telegram-desktop, vlc, vlc-plugins-all, loupe, qbittorrent, gnome-calculator, gnome-clocks, gnome-weather.
 - `creative.packages` — gimp, inkscape, blender, krita, kdenlive, obs-studio, audacity, darktable.
 - `dev.packages` — neovim, helix, zed, git, lazygit, github-cli, nodejs, pnpm, npm, rust, go, python, uv, docker, docker-compose, mise, ripgrep, fd, bat, eza, jq, ttf-firacode-nerd.
 - `gaming.packages` — steam, gamemode, mangohud, lutris, wine, winetricks, lib32-gamemode, lib32-mangohud, discord.
